@@ -1,0 +1,19 @@
+getgenv().khen = {
+    ['Silent'] = {
+        Normal = {
+            Enabled = true,
+            HitPart = "HumanoidRootPart",
+            Prediction = 0.1657724,
+            AirPrediction = 0.149,
+        },
+        FOV = {
+            FOVSize = 130,
+            ShowFOV = true,
+        },
+        Resolver = {
+            Enabled = true,
+        }
+    },
+}
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/khenn791/script-khen/refs/heads/main/SilentAim", true))();
